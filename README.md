@@ -34,7 +34,7 @@
 
 <td width="60%" valign="top">
 
-# 👨‍💻 About This Repository
+# 👨‍💻 About This Repositories
 
 Welcome to my **Developer Portfolio & Coding Journey** 🚀
 
