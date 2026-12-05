@@ -38,7 +38,7 @@
 
 Welcome to my **My Developer Portfolio & Coding Journey** 🚀
 
-This repository showcases my work as a **Full Stack Web Developer**, **AI Developer**, and **Data Structures & Algorithms (DSA) Enthusiast**. It serves as a central hub for my projects, coding practice, innovative projects, and continuous learning.
+This repository showcases my work as a **Full Stack Web Developer**, **AI Developer**, and **Data Structures & Algorithms (DSA) Enthusiast**. It serves as a central hub for my projects, Coding practice, innovative projects, and continuous learning.
 ---
 
 
