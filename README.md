@@ -46,7 +46,7 @@ This repository showcases my work as a **Full Stack Web Developer**, **AI Develo
 
 ```text
 🌐 Full Stack Development      ████████████░░░ 85%
-🤖 Artificial Intelligence     ██████████░░░░ 75%
+🤖 Artificial Intelligence & ML    ██████████░░░░ 75%
 ⚡ Data Structures & Algorithms ███████████░░ 80%
 📚 Continuous Learning         ██████████████ 100%
 ```
