@@ -53,7 +53,7 @@ This repository showcases my work as a **Full Stack Web Developer**, **AI Develo
 
 ---
 
-⭐ **If you like my work, don't forget to star this repository!**
+⭐ **If you like my work, don't forget to star this repositories!**
 
 </td>
 
