@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./krishna-das-banner.svg" width="900" alt="Krishna Das - Full Stack Web and AI Developer" />
+<img src="./krishna-das-banner.svg" width="900" alt="Krishna Das - Full Stack and AI Developer" />
 
 </div>
 
