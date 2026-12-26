@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="./hero-banner.svg" width="910" alt="Krishna Das - Full Stack Web and AI Developer" />
+<img src="./hero-banner.svg" width="900" alt="Krishna Das - Full Stack Web and AI Developer" />
 
 </div>
 
